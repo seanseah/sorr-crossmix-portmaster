@@ -42,3 +42,11 @@ Other CrossMix / TrimUI Smart Pro versions will likely work similarly as long as
             ├── mod/          # (if present in your pack)
             ├── palettes/     # (if present in your pack)
             └── savegame/     # (if present in your pack)
+```
+
+## Setup
+1. Copy your existing SorR game folder into /mnt/SDCARD/Data/ports/sorr/.
+2. Replace the bgdi file: Overwrite the existing bgdi binary in /mnt/SDCARD/Data/ports/sorr/ with the self-contained aarch64 bgdi binary. (The original 32-bit armhf binary will not run on the TrimUI Smart Pro.)
+3. Replace the SoRR.sh
+4. Run chmod +x on bgdi and SoRR.sh (and ensure Unix LF line endings if edited on Windows)
+5. Refresh ROMs if needed and launch SoRR from the Ports menu.
